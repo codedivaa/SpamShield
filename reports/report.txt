@@ -1,0 +1,9 @@
+SPAMSHIELD REPORT
+==================================================
+
+Total Messages : 5169
+Spam Messages : 653
+Ham Messages : 4516
+Spam Percentage : 12.63%
+Ham Percentage : 87.37%
+
